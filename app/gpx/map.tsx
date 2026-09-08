@@ -103,14 +103,23 @@ export default function MapView({
 
     L.control.zoom({ position: "topright" }).addTo(map);
 
-    L.tileLayer(
-      "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-      {
-        attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
-        maxZoom: 19,
-      }
-    ).addTo(map);
+    // CARTO started watermarking tiles fetched without an API key, so the
+    // basemap is Esri's Light Gray Canvas: same pale grey, no key, no account.
+    // It ships label-free, with place names in a separate reference layer, and
+    // only renders to z16 — past that Leaflet upscales rather than capping zoom.
+    const esri = (service: string) =>
+      L.tileLayer(
+        `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${service}/MapServer/tile/{z}/{y}/{x}`,
+        {
+          attribution:
+            '&copy; <a href="https://www.esri.com/">Esri</a> &copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>',
+          maxNativeZoom: 16,
+          maxZoom: 19,
+        }
+      ).addTo(map);
+
+    esri("World_Light_Gray_Base");
+    esri("World_Light_Gray_Reference");
 
     const latLngs = points.map((p) => [p.lat, p.lon] as [number, number]);
 
