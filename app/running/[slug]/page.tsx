@@ -56,6 +56,18 @@ export default async function RacePage({
       </a>
     );
   }
+  if (race.results) {
+    meta.push(
+      <a
+        href={race.results}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="underline underline-offset-4 hover:text-fg"
+      >
+        results
+      </a>
+    );
+  }
   if (race.gpx) {
     meta.push(
       <Link
@@ -115,6 +127,11 @@ export default async function RacePage({
         </p>
         {race.recap ? (
           <>
+            {race.inProgress && (
+              <p className="mt-8 rounded border border-fg/20 px-4 py-3 text-sm text-fg/60 italic">
+                This recap is still a work in progress.
+              </p>
+            )}
             <div
               className="prose mt-8 text-fg/80 prose-a:text-fg prose-a:underline prose-p:mb-6 prose-img:my-8 prose-img:max-h-[40rem] prose-img:w-auto prose-img:mx-auto prose-h2:text-xl prose-h2:font-bold prose-h2:text-fg prose-h2:mt-10 prose-h2:mb-4"
               dangerouslySetInnerHTML={{ __html: race.contentHtml }}

@@ -27,7 +27,9 @@ export type Race = {
   distance: string;
   time: string;
   strava?: string;
+  results?: string;
   recap?: boolean;
+  inProgress?: boolean;
   gpx?: string;
   elevation?: string;
 };
@@ -44,7 +46,9 @@ export function getAllRaces(): Race[] {
       distance: data.distance,
       time: data.time,
       strava: data.strava,
+      results: data.results,
       recap: Boolean(data.recap),
+      inProgress: Boolean(data.inProgress),
       gpx: data.gpx,
       elevation: data.elevation,
     };
@@ -78,7 +82,9 @@ export async function getRace(slug: string) {
     distance: data.distance,
     time: data.time,
     strava: data.strava,
+    results: data.results,
     recap: Boolean(data.recap),
+    inProgress: Boolean(data.inProgress),
     gpx: data.gpx,
     elevation: data.elevation,
     contentHtml: result.toString(),

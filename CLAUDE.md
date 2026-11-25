@@ -1,5 +1,9 @@
 @AGENTS.md
 
+# Race recaps (`content/races/`)
+
+Hamilton writes recaps. Claude only cleans them up: fix spelling, punctuation, capitalization, and markdown formatting (section headers, image tags, frontmatter). Never write new prose, add sentences, or reword anything. If a passage is unclear, ask rather than rewrite.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know
