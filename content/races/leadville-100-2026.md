@@ -15,11 +15,11 @@ It was only fitting that, 9 years later, as I toed the start line for my own att
 
 ![](/races/leadville-100-2.jpg)
 
-My first 100 miler was the [Run Rabbit Run 100](/running/run-rabbit-run-100-2024) in 2024. This race was a mess to say the least. I finished, but that was about all I did (in all fairness, my only goal for this race was to finish). I spent 2 days and one night out, suffered for 35 hours 21 minutes, and crossed the line merely 39 minutes before the cutoff. I couldn't stand after, could barely walk for a few days, but I had my first belt buckle and taste of the 100 mile distance.
+My first 100 miler was the [Run Rabbit Run 100](/blog/run-rabbit-run-100-2024) in 2024. This race was a mess to say the least. I finished, but that was about all I did (in all fairness, my only goal for this race was to finish). I spent 2 days and one night out, suffered for 35 hours 21 minutes, and crossed the line merely 39 minutes before the cutoff. I couldn't stand after, could barely walk for a few days, but I had my first belt buckle and taste of the 100 mile distance.
 
 This experience was bad enough that I didn't sign up for another 100 for 2 years. I settled for some road marathons (3) and ultramarathons varying from the 50k-100k distance (7) during this time, but was too nervous/scared to sign up for another 100 miler. But it was time to come back.
 
-When I first did Run Rabbit Run, I actually started with the [50 mile race](/running/run-rabbit-run-50-2023) the year before. My first 50, about 9 months after a stress fracture in my shin. The 100 barely overlaps with the 50 at all, and both were grueling. Mirroring my experience at Run Rabbit Run, I ran the [Leadville Silver Rush 50](/running/leadville-50-2025) last year, and now was coming back for the belt buckle.
+When I first did Run Rabbit Run, I actually started with the [50 mile race](/blog/run-rabbit-run-50-2023) the year before. My first 50, about 9 months after a stress fracture in my shin. The 100 barely overlaps with the 50 at all, and both were grueling. Mirroring my experience at Run Rabbit Run, I ran the [Leadville Silver Rush 50](/blog/leadville-50-2025) last year, and now was coming back for the belt buckle.
 
 ![](/races/leadville-100-3.jpg)
 
@@ -409,7 +409,7 @@ We reach the Dam. I'm doubled over on my poles. There's Sadie. I give Brooks a h
 
 Brooks hands off the pack. I haven't been drinking much so we don't really need to refill water or anything. I guess let's get moving. I should take a gel. Still have hours to go.
 
-16 miles to the end is brutal. I talked about this in my [Canyons 100k](/running/canyons-100k-2026) recap — at Canyons, the last 16 miles is 8, then 4, then 4, with 2 aid stations in between. That sounded so much better than 16. Well, here I've gotten exactly what I dreaded. 16 straight to the end. It's only fitting.
+16 miles to the end is brutal. I talked about this in my [Canyons 100k](/blog/canyons-100k-2026) recap — at Canyons, the last 16 miles is 8, then 4, then 4, with 2 aid stations in between. That sounded so much better than 16. Well, here I've gotten exactly what I dreaded. 16 straight to the end. It's only fitting.
 
 Some quick mental math. We got to the Dam at 1:15 am. A few minutes behind schedule. Sub 25 isn't impossible, but it's pretty close to that now. 16 miles to go and 3 hours 45 minutes. At 4 hours it would be 15 minute miles, so now we need 14 minute miles. I'm not sure I could do that on flat trails right now, and we've got 2 climbs in here too. Damn. I'm not going to make it.
 
@@ -545,6 +545,6 @@ I'm not sure when I'll be back, but I know it won't be long.
 
 ---
 
-Some thoughts from after the race: [Afterthoughts](/running/leadville-100-2026/afterthoughts).
+Some thoughts from after the race: [Afterthoughts](/blog/leadville-100-2026/afterthoughts).
 
-A video of me, Brooks and Sadie throughout the race: [Video](/running/leadville-100-2026/video).
+A video of me, Brooks and Sadie throughout the race: [Video](/blog/leadville-100-2026/video).

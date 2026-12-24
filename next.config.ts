@@ -7,6 +7,14 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.join(__dirname),
   },
+  // /running was renamed to /blog; keep old links (shared posts, Strava
+  // descriptions, search results) working.
+  async redirects() {
+    return [
+      { source: "/running", destination: "/blog", permanent: true },
+      { source: "/running/:path*", destination: "/blog/:path*", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

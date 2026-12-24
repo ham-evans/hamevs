@@ -262,7 +262,7 @@ export default function CrewGuide() {
     <main className="flex flex-1 flex-col items-center px-5 py-16 sm:px-6 sm:py-24">
       <div className="w-full max-w-3xl">
         <Link
-          href="/running/leadville-100-2026"
+          href="/blog/leadville-100-2026"
           className="text-sm text-fg/50 underline underline-offset-4 hover:text-fg"
         >
           &larr; Leadville Trail 100
@@ -273,7 +273,7 @@ export default function CrewGuide() {
         <p className="mt-2 text-sm text-fg/50">
           Aug 22, 2026 &middot; 99.9 mi &middot; 4:00 AM start &middot;{" "}
           <Link
-            href="/running/leadville-100-2026/gpx"
+            href="/blog/leadville-100-2026/gpx"
             className="underline underline-offset-4 hover:text-fg"
           >
             route

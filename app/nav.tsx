@@ -7,10 +7,10 @@ export default function Nav() {
         home
       </Link>
       <Link
-        href="/running"
+        href="/blog"
         className="underline underline-offset-4 hover:text-fg"
       >
-        running
+        blog
       </Link>
       <Link
         href="/gpx"

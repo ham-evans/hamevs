@@ -45,7 +45,7 @@ export default function Afterthoughts() {
     <main className="flex flex-1 flex-col items-center px-6 py-24">
       <article className="w-full max-w-2xl">
         <Link
-          href="/running/leadville-100-2026"
+          href="/blog/leadville-100-2026"
           className="text-sm text-fg/50 underline underline-offset-4 hover:text-fg"
         >
           &larr; Leadville Trail 100

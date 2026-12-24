@@ -4,5 +4,5 @@ import { redirect } from "next/navigation";
 // Fuel block, and the drop-bag lists are at the bottom of that page. Kept as a
 // redirect so any link already shared with crew still lands somewhere useful.
 export default function FuelingPlan() {
-  redirect("/running/leadville-100-2026/crew");
+  redirect("/blog/leadville-100-2026/crew");
 }

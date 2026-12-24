@@ -41,7 +41,7 @@ export default function RaceGpxClient({ slug, title, src }: Props) {
 
   const backLink = (
     <Link
-      href={`/running/${slug}`}
+      href={`/blog/${slug}`}
       className="text-xs text-fg/50 underline underline-offset-4 hover:text-fg shrink-0"
     >
       &larr; {title}
@@ -53,7 +53,7 @@ export default function RaceGpxClient({ slug, title, src }: Props) {
       <main className="flex flex-1 flex-col items-center px-6 py-24">
         <div className="w-full max-w-2xl">
           <Link
-            href={`/running/${slug}`}
+            href={`/blog/${slug}`}
             className="text-sm text-fg/50 underline underline-offset-4 hover:text-fg"
           >
             &larr; back to recap

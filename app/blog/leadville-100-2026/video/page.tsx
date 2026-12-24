@@ -21,7 +21,7 @@ export default function LeadvilleVideo() {
     <main className="flex flex-1 flex-col items-center px-6 py-24">
       <article className="w-full max-w-3xl">
         <Link
-          href="/running/leadville-100-2026"
+          href="/blog/leadville-100-2026"
           className="text-sm text-fg/50 underline underline-offset-4 hover:text-fg"
         >
           &larr; Leadville Trail 100
@@ -57,14 +57,14 @@ export default function LeadvilleVideo() {
         <p className="mt-8 text-sm text-fg/50">
           The written recap lives on the{" "}
           <Link
-            href="/running/leadville-100-2026"
+            href="/blog/leadville-100-2026"
             className="underline underline-offset-4 hover:text-fg"
           >
             race page
           </Link>
           , with more in the{" "}
           <Link
-            href="/running/leadville-100-2026/afterthoughts"
+            href="/blog/leadville-100-2026/afterthoughts"
             className="underline underline-offset-4 hover:text-fg"
           >
             afterthoughts

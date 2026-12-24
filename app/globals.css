@@ -11,6 +11,26 @@ body {
   color: var(--color-fg);
 }
 
+body {
+  letter-spacing: -0.011em;
+}
+
+/* Links carry a faint underline that firms up on hover, rather than a
+   full-strength one at rest. Keyed off the existing `underline` utility so
+   every link on the site picks it up; currentColor keeps it right for muted
+   links as well as body-colored ones. */
+a.underline,
+.prose a {
+  text-decoration-color: color-mix(in srgb, currentColor 30%, transparent);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+a.underline:hover,
+.prose a:hover {
+  text-decoration-color: color-mix(in srgb, currentColor 70%, transparent);
+}
+
 /* Long-form reading gets a serif. Only the article body carries .prose, so the
    split falls out of the markup already in place: race titles, the meta line,
    nav and the race index stay on the sans. */

@@ -71,7 +71,7 @@ export default async function RacePage({
   if (race.gpx) {
     meta.push(
       <Link
-        href={`/running/${slug}/gpx`}
+        href={`/blog/${slug}/gpx`}
         className="underline underline-offset-4 hover:text-fg"
       >
         route
@@ -81,7 +81,7 @@ export default async function RacePage({
   if (slug === "leadville-100-2026") {
     meta.push(
       <Link
-        href={`/running/${slug}/video`}
+        href={`/blog/${slug}/video`}
         className="underline underline-offset-4 hover:text-fg"
       >
         video
@@ -89,7 +89,7 @@ export default async function RacePage({
     );
     meta.push(
       <Link
-        href={`/running/${slug}/crew`}
+        href={`/blog/${slug}/crew`}
         className="underline underline-offset-4 hover:text-fg"
       >
         crew &amp; fueling guide
@@ -97,7 +97,7 @@ export default async function RacePage({
     );
     meta.push(
       <Link
-        href={`/running/${slug}/afterthoughts`}
+        href={`/blog/${slug}/afterthoughts`}
         className="underline underline-offset-4 hover:text-fg"
       >
         afterthoughts
@@ -109,10 +109,10 @@ export default async function RacePage({
     <main className="flex flex-1 flex-col items-center px-6 py-24">
       <article className="w-full max-w-2xl">
         <Link
-          href="/running"
+          href="/blog"
           className="text-sm text-fg/50 underline underline-offset-4 hover:text-fg"
         >
-          &larr; all races
+          &larr; all posts
         </Link>
         <h1 className="mt-6 text-2xl font-bold tracking-tight text-fg">
           {race.title}
