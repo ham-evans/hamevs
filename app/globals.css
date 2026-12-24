@@ -224,3 +224,10 @@ figure:has(img[src^="/races/profile/"]) {
 .gpx-waypoint-label:hover::before {
   border-top-color: rgba(0, 0, 0, 1) !important;
 }
+
+/* Kilimanjaro day strips: a relief map with a profile under it. At full column
+   width they outweigh the prose around them, so they sit a little narrower. */
+figure svg.kili-strip {
+  width: 88%;
+  margin: 0 auto;
+}

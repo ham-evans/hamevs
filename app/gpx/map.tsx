@@ -103,38 +103,32 @@ export default function MapView({
 
     L.control.zoom({ position: "topright" }).addTo(map);
 
-    // CARTO started watermarking tiles fetched without an API key, so the
-    // basemap is Esri's Light Gray Canvas: same pale grey, no key, no account.
-    // It ships label-free, with place names in a separate reference layer, and
-    // only renders to z16 — past that Leaflet upscales rather than capping zoom.
-    const esri = (service: string) =>
-      L.tileLayer(
-        `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${service}/MapServer/tile/{z}/{y}/{x}`,
-        {
-          attribution:
-            '&copy; <a href="https://www.esri.com/">Esri</a> &copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>',
-          maxNativeZoom: 16,
-          maxZoom: 19,
-        }
-      ).addTo(map);
-
-    esri("World_Light_Gray_Base");
-    esri("World_Light_Gray_Reference");
+    // Esri World Imagery: satellite basemap, no key or account needed. Terrain
+    // reads far better than a flat grey canvas, especially on mountain routes.
+    L.tileLayer(
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      {
+        attribution:
+          'Imagery &copy; <a href="https://www.esri.com/">Esri</a>, Maxar, Earthstar Geographics',
+        maxNativeZoom: 19,
+        maxZoom: 19,
+      }
+    ).addTo(map);
 
     const latLngs = points.map((p) => [p.lat, p.lon] as [number, number]);
 
     // Route line
     L.polyline(latLngs, {
-      color: "#000",
+      color: "#fff",
       weight: 3,
-      opacity: 0.35,
+      opacity: 0.85,
     }).addTo(map);
 
     // Highlight line (initially empty)
     const hlLine = L.polyline([], {
-      color: "#000",
+      color: "#fb923c",
       weight: 4,
-      opacity: 0.9,
+      opacity: 1,
     }).addTo(map);
     highlightLineRef.current = hlLine;
 
