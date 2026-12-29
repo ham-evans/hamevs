@@ -42,6 +42,8 @@ We also saw a very cool flower called the fireball lily. As we climbed through t
 
 We got to camp a bit before 5, and were surprised to see how empty it was. The campgrounds here are massive and clearly set up for the very high season. Mid-December, however, is the low season, and it was very quiet as a result. We saw maybe 2 other groups total, 2 older British guys maybe in their 60s and then one Mexican who lived in Canada hiking solo. Low season was a theme of our trip and we were super grateful for it! We hung out for a bit as they set up our tents, changed clothes, got warm, and took more pictures. The first afternoon we were just chilling, playing some cards, and were treated to some lovely popcorn and cookies with hot drinks.
 
+![Machame Camp](/races/kilimanjaro/day-1-machame-camp.jpg)
+
 Not long after, it was time for dinner. We were a bit unsure what the food would be like, especially on the first day, and were served soup, which we were excited about! After a few bowls each, we had finished soup and thought we were done for dinner... little did we know. They then came in with pasta and beef sauce and more! We were a good bit full already but made it work and did our best to eat some more.
 
 After dinner it was basically time for bed. We hung out a little bit, and it got quite rainy as we fell asleep around 8:30.
@@ -49,6 +51,28 @@ After dinner it was basically time for bed. We hung out a little bit, and it got
 ## Day 2 · Machame Camp → Shira 2 Camp
 
 ![December 12 · 3.8 mi · +3,015 / -190 ft · Shira 2 Camp 12,761 ft](/races/profile/kilimanjaro-day-2-shira-2.svg)
+
+Day two for me started at 1 am when I had to pee. Our whole group was taking Diamox, a drug to help with altitude sickness and rapid acclimatization. One of the main side effects is you have to pee twice as often as normal, so this was a regular recurrence. With our tents being super close, lots of *ziiiiiip* in the middle of the night as the tents open. 1 am on this day, though, when I got up was some of the best stars I've ever seen. So good I had to go back into my tent to grab my glasses. That being said, it was also cold enough I didn't stay out long.
+
+We then woke up around 5:30 am. We were supposed to be woken up by our guides around 6 am every day, but I think literally every day we beat them awake. This morning Brooks and Morgan were the early risers, and the rustling around woke us up to a stunning sunrise (another theme of the trip).
+
+One of my reservations on this trip was the quality of the coffee. I almost brought my own and an AeroPress, but decided against it. Every morning they brought us some coffee relatively early, and to my surprise it was relatively drinkable! Especially for instant coffee, could've been a lot worse. We had coffee this morning outside with the sunrise up on a small hill above camp. This morning was relatively clear, and we got our first views of the mountain and the summit! Stunning!
+
+The summit did look a bit intimidating in the background. A long ways to go for sure, and it was still 10,000 feet higher than we were! Crazy. Still very pretty nonetheless. Still some clouds up there and a lot of snow for sure. Soon after coffee we had breakfast of what would soon become our regular - oatmeal (porridge?), pancakes, sausage (until they learned we weren't touching these), and some fruit. We packed our bags, hung out for a little as the team packed up camps and things and we brushed our teeth, then did pictures with the whole team and introductions in front of the camp sign. We started hiking right around 7.
+
+Hiking on day 2 was very chill. 3.6 miles, maybe 3,000 feet of climbing, mostly up this stunning treed ridgeline. As we were ascending, we had some stunning views of Meru in the distance, the 15k foot mountain near Arusha. We saw the landscape continuing to change here as we climbed up into the moorland zone. One of the coolest parts of the trek was the changing landscape, especially over the first 3 days.
+
+![Day 2 ridgeline](/races/kilimanjaro/day-2-ridgeline.jpg)
+
+It felt like we were on the ridge all day. At some point we slightly flattened out, took a short break for the bathroom and putting on some rain gear, and got sprinkled on the last hour or so into Shira Camp. Another theme of the trip - about 30 minutes after we got into camp and were comfortably in our dining tent playing cards, it started pouring! Herment knew the weather perfectly.
+
+Camp came so fast it felt like we had barely hiked at all. We checked in at the lodge, wandered around exploring a little, and cleaned up in the tents. We played some cards with tea and hot chocolate and had lunch shortly after. It was raining on and off all afternoon, and we got some nice mountain views of the ridgeline opposite Kilimanjaro but no views of the summit.
+
+We then read for a while, had a nap for an hour maybe? Was a great sleep, we could've gone much longer even! We woke up from this, played some more cards and read for a little, and did more exploring and hanging out around camp. Before we knew it, it was dinner time. We had soup, rice, greens, and egg with scallion.
+
+![Dinner in the dining tent at Shira Camp](/races/kilimanjaro/day-2-dinner-tent.jpg)
+
+After dinner we had our briefing for the next day, and started winding down for the end of day 2. Everyone feeling strong and no big issues yet!
 
 ## Day 3 · Shira 2 Camp → Barranco Camp via Lava Tower
 
